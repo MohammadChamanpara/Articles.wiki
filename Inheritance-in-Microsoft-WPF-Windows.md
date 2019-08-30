@@ -20,4 +20,4 @@ Code can explain this best, so please take a look at the implementations here:
 - [XAML](https://github.com/MohammadChamanpara/Ghanavaat/blob/master/code/SubSystems/APM_GlobalForms/Bank/frm_glb_bank.xaml)  
 - [CS](https://github.com/MohammadChamanpara/Ghanavaat/blob/master/code/SubSystems/APM_GlobalForms/Bank/frm_glb_bank.xaml.cs)  
 
-Pardon the naming convention of that project which is far from ideal.
+Cheers
